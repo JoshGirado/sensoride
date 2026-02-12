@@ -1,0 +1,10 @@
+
+
+dtoverlay=dwc2
+           dtoverlay=dwc2           dtoverlay=uart4
+enable_uart=1
+dtoverlay=uart2
+dtoverlay=uart3
+dtoverlay=uart4
+dtoverlay=uart5
+

@@ -1,0 +1,7 @@
+2026/02/05-18:48:05.899 8df Reusing MANIFEST /home/sensoride/.config/chromium/Default/WebStorage/3/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/02/05-18:48:05.899 8df Recovering log #4
+2026/02/05-18:48:05.900 8df Reusing old log /home/sensoride/.config/chromium/Default/WebStorage/3/IndexedDB/indexeddb.leveldb/000004.log 
+2026/02/05-18:48:05.967 8dd Level-0 table #8: started
+2026/02/05-18:48:05.972 8dd Level-0 table #8: 24526 bytes OK
+2026/02/05-18:48:05.975 8dd Delete type=0 #4
+2026/02/05-18:48:05.975 8dd Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,52 @@
+Xsession: X session started for sensoride at Wed 11 Feb 15:06:24 PST 2026
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+xrdb: Can't open display ''
+xhost:  unable to open display ""
+dbus-update-activation-environment: setting USER=sensoride
+dbus-update-activation-environment: setting TEXTDOMAIN=pam_chksshpwd
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=wayland
+dbus-update-activation-environment: setting HOME=/home/sensoride
+dbus-update-activation-environment: setting DESKTOP_SESSION=rpd-labwc
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting LOGNAME=sensoride
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1000
+dbus-update-activation-environment: setting LANG=en_GB.UTF-8
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=rpd-labwc
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm/data/sensoride
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting GDMSESSION=rpd-labwc
+dbus-update-activation-environment: setting NO_AT_BRIDGE=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting PWD=/home/sensoride
+no profile matched
+pgrep: pattern that searches for process name longer than 15 characters will result in zero matches
+Try `pgrep -f' option to match against the complete command line.
+pgrep: pattern that searches for process name longer than 15 characters will result in zero matches
+Try `pgrep -f' option to match against the complete command line.
+
+(polkit-mate-authentication-agent-1:1468): GLib-CRITICAL **: 15:06:30.744: g_variant_new_string: assertion 'string != NULL' failed
+
+(polkit-mate-authentication-agent-1:1468): polkit-mate-1-WARNING **: 15:06:30.744: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
+** Message: 15:06:31.660: batt: battery 0 not found
+** Message: 15:06:31.835: up: No network connection - polling...
+[1745:1745:0211/150646.551170:ERROR:chrome/browser/process_singleton_posix.cc:345] Failed to create /home/sensoride/.config/chromium/SingletonLock: File exists (17)
+Opening in existing browser session.
+[1775:1815:0211/192619.904184:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[1775:1815:0211/192642.181039:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+** Message: 19:26:47.481: up: Checking for updates
+** Message: 19:26:52.821: up: Cache updated - comparing versions
+** Message: 19:26:58.550: up: Check complete - 2 updates available
+[1775:1815:0211/192737.408071:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[1775:1815:0211/192917.410178:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[1775:1815:0211/193247.466339:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+polkit-agent-helper-1: pam_authenticate failed: Authentication failure
+polkit-agent-helper-1: pam_authenticate failed: Authentication failure
+
+(polkit-mate-authentication-agent-1:1468): GLib-GIO-CRITICAL **: 19:35:00.457: g_task_return_boolean: assertion '!task->ever_returned' failed
+** Message: 19:36:57.721: up: Checking for updates
+** Message: 19:36:58.860: up: Cache updated - comparing versions
+** Message: 19:37:01.620: up: Check complete - no updates available
+[1775:1815:0211/194000.420508:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[1775:1775:0211/195940.420129:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (2009.83s) location=TabIcon@chrome/browser/ui/views/tabs/tab_icon.cc:95

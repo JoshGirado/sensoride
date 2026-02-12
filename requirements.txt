@@ -1,0 +1,22 @@
+# Raspberry Pi 5 Motorcycle Safety System
+# Required Python packages
+
+# Serial communication
+pyserial>=3.5
+
+# GPS NMEA parsing
+pynmea2>=1.18.0
+
+# JSON handling (built-in, but ensure version)
+# No external package needed
+
+# Logging (built-in)
+# No external package needed
+
+# Threading (built-in)
+# No external package needed
+
+# Optional: For better performance monitoring
+psutil>=5.9.0
+
+# Install with: pip install -r requirements.txt
